@@ -1,0 +1,42 @@
+Info: Total warnings: 0, errors: 0.
+Info: Processing symbol 'D1:LED_SMD:LED_1210_3225Metric'.
+Info: Processing symbol 'BT1:Battery:BatteryHolder_Keystone_2998_1x6.8mm'.
+Info: Processing symbol 'R1:Resistor_SMD:R_01005_0402Metric'.
+Added BT1 (footprint 'Battery:BatteryHolder_Keystone_2998_1x6.8mm').
+Changed REF** reference designator to BT1.
+Changed BT1 value from BatteryHolder_Keystone_2998_1x6.8mm to 9v.
+Updated BT1 symbol association from  to /b288a653-7e0a-4aad-9a34-c432d96592ca.
+Updated BT1 fields.
+Updated BT1 sheetname to '/'.
+Updated BT1 sheetfile to 'led.kicad_sch'.
+Add net Net-(BT1--).
+Connected BT1 pin 2 to Net-(BT1--).
+Add net Net-(BT1-+).
+Connected BT1 pin 1 to Net-(BT1-+).
+Connected BT1 pin 1 to Net-(BT1-+).
+Added D1 (footprint 'LED_SMD:LED_1210_3225Metric').
+Changed REF** reference designator to D1.
+Changed D1 value from LED_1210_3225Metric to LED.
+Updated D1 symbol association from  to /a23da6c8-c27c-4f06-b662-0a0b02a33725.
+Updated D1 fields.
+Updated D1 sheetfile to 'led.kicad_sch'.
+Updated D1 footprint filters to 'LED* LED_SMD:* LED_THT:*'.
+Add net Net-(D1-A).
+Connected D1 pin 2 to Net-(D1-A).
+Connected D1 pin 1 to Net-(BT1--).
+Added R1 (footprint 'Resistor_SMD:R_01005_0402Metric').
+Changed REF** reference designator to R1.
+Changed R1 value from R_01005_0402Metric to 470.
+Updated R1 symbol association from  to /19298892-b551-4b23-813b-62549e284597.
+Updated R1 fields.
+Updated R1 sheetname to '/'.
+Updated R1 sheetfile to 'led.kicad_sch'.
+Updated R1 footprint filters to 'R_*'.
+Connected R1 pin 1 to Net-(BT1-+).
+Connected R1 pin 2 to Net-(D1-A).
+
+
+Updated D1 sheetname to '/'.
+
+
+Info: Total warnings: 0, errors: 0.
